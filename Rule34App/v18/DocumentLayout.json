@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\source\\repos\\Rule34App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Qt\\6.12.1\\msvc2022_64\\lib\\cmake\\Qt6\\QtPublicWindowsHelpers.cmake||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QtPublicWindowsHelpers.cmake",
+              "DocumentMoniker": "D:\\Qt\\6.12.1\\msvc2022_64\\lib\\cmake\\Qt6\\QtPublicWindowsHelpers.cmake",
+              "RelativeDocumentMoniker": "..\\..\\..\\Qt\\6.12.1\\msvc2022_64\\lib\\cmake\\Qt6\\QtPublicWindowsHelpers.cmake",
+              "ToolTip": "D:\\Qt\\6.12.1\\msvc2022_64\\lib\\cmake\\Qt6\\QtPublicWindowsHelpers.cmake",
+              "RelativeToolTip": "..\\..\\..\\Qt\\6.12.1\\msvc2022_64\\lib\\cmake\\Qt6\\QtPublicWindowsHelpers.cmake",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAhwH0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-11T23:07:03.549Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
